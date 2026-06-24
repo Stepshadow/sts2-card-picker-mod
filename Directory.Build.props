@@ -1,0 +1,7 @@
+<Project>
+  <PropertyGroup>
+    <GodotPath>D:/Game/我在想什么/Godot_v4.5.1-stable_mono_win64/Godot_v4.5.1-stable_mono_win64/Godot_v4.5.1-stable_mono_win64.exe</GodotPath>
+
+    <Sts2Path>D:/steam2/steamapps/common/Slay the Spire 2</Sts2Path>
+  </PropertyGroup>
+</Project>
